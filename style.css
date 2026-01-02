@@ -1,0 +1,101 @@
+/* GLOBAL STYLE */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ffdee9, #b5fffc);
+  color: #333;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 100px 20px;
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(8px);
+  border-bottom: 2px solid rgba(255,255,255,0.3);
+}
+
+header h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+header p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 12px 24px;
+  background: #ff4f8b;
+  color: white;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ff2d6f;
+}
+
+/* CARD SECTION */
+.card {
+  width: 70%;
+  margin: 50px auto;
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  color: #ff2d6f;
+}
+
+/* GALLERY */
+.gallery {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.gallery h2 {
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.grid img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.grid img:hover {
+  transform: scale(1.08);
+}
+
+/* FOOTER */
+footer {
+  margin-top: 50px;
+  padding: 20px;
+  text-align: center;
+  background: rgba(255,255,255,0.5);
+}
